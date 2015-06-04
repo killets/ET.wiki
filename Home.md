@@ -4,4 +4,4 @@
 [各类书单 stackoverflow](http://stackoverflow.com/questions/22873/language-books-tutorials-for-popular-languages)
 
 ## Course
-[Introduction to Algorithms CLRP](http://videolectures.net/mit6046jf05_leiserson_lec01/)
+[Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)
