@@ -14,6 +14,7 @@
 
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
+
 [Bjarne Stroustrup c++](http://www.stroustrup.com/C++.html)
 
 [wikibook](http://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
