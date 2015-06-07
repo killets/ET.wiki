@@ -15,5 +15,7 @@
 ###C++
 [Bjarne Stroustrup c++](http://www.stroustrup.com/C++.html)
 
+[wikibook](http://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
+
 ## Job hunting
 [待字闺中](http://www.mitbbs.com/bbsdoc/JobHunting.html)
