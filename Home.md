@@ -13,6 +13,7 @@
 算法I-IV(C++实现)--基础、数据结构、排序和搜索(第三版) 高清扫描版.pdf
 
 ###C++
+[StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 [Bjarne Stroustrup c++](http://www.stroustrup.com/C++.html)
 
 [wikibook](http://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
