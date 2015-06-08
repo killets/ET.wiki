@@ -4,6 +4,7 @@
 [Book Review ACCU](http://www.accu.org/index.php/book_reviews_redirect)
 [各类书单 stackoverflow](http://stackoverflow.com/questions/22873/language-books-tutorials-for-popular-languages)
 
+[verycd 计算机经典书籍](http://www.verycd.com/topics/24717/)
 ## Course
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
