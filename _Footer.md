@@ -1,1 +1,1 @@
-test
+Focus on making things better, not bigger.
