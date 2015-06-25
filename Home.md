@@ -13,6 +13,8 @@
 
 算法I-IV(C++实现)--基础、数据结构、排序和搜索(第三版) 高清扫描版.pdf
 
+一亩三分地算法汇总 (http://www.1point3acres.com/bbs/thread-35139-1-1.html)
+
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 
