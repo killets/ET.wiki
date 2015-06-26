@@ -2,8 +2,11 @@
 
 ## 书单：
 [Book Review ACCU](http://www.accu.org/index.php/book_reviews_redirect)
+
 [各类书单 stackoverflow](http://stackoverflow.com/questions/22873/language-books-tutorials-for-popular-languages)
+
 [C++台湾](https://www.ptt.cc/man/C_and_CPP/D535/D694/M.1129432938.A.E1D.html)
+
 [verycd 计算机经典书籍](http://www.verycd.com/topics/24717/)
 ## Course
 ###ALGORITHMS
