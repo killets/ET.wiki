@@ -8,6 +8,9 @@
 [C++台湾](https://www.ptt.cc/man/C_and_CPP/D535/D694/M.1129432938.A.E1D.html)
 
 [verycd 计算机经典书籍](http://www.verycd.com/topics/24717/)
+
+[程序员练级](http://coolshell.cn/articles/4990.html#jtss-qzone)
+
 ## Course
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
