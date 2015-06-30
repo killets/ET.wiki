@@ -21,6 +21,8 @@
 
 一亩三分地算法汇总 (http://www.1point3acres.com/bbs/thread-35139-1-1.html)
 
+[清华参考网址](https://www.coursera.org/course/dsalgo)
+
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 
