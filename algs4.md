@@ -2,9 +2,9 @@
 
 **Successor with delete:** Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
 
-Remove x from S
+* Remove x from S
 
-Find the successor of x: the smallest y in S such that y≥x.
+* Find the successor of x: the smallest y in S such that y≥x.
 
 design a data type so that all operations (except construction) should take logarithmic time or better.
 
@@ -14,7 +14,9 @@ Hint: use the modification of the union-find data discussed in the previous ques
 
 ***
 
-    Initialization: 0, 1, 2,..N-1, every node is alone(root is itself) and has a successor data record. 
+    Initialization: 0, 1, 2,..N-1, every node is alone(root is itself) and
+
+                    has a successor data record. 
 
                  int [] id; //father or root, id[i]=i;
                  int [] suc;//successor, suc[i]=i+1;
@@ -29,3 +31,5 @@ Hint: use the modification of the union-find data discussed in the previous ques
      1 (deleted)
 
      Find successor(0)= root(suc[0])=root(1)=2;
+
+     ref: [blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
