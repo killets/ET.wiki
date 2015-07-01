@@ -36,3 +36,6 @@
 [葵花宝典](http://www.mitbbs.com/bbsdoc/Programming.html)
 
 [资源](https://www.evernote.com/shard/s21/sh/c2035c38-1a80-4fd4-8c93-8ca0ad9ffb48/35079ac1bf5ae3ea)
+
+##Persons
+[johncorser](http://www.johncorser.com/)
