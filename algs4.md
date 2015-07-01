@@ -36,5 +36,5 @@ Hint: use the modification of the union-find data discussed in the previous ques
 
      basic Union-Find instead of weighted union-find.
  
-     Ref:[blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
+* Ref:[blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
     
