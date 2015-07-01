@@ -24,6 +24,10 @@ It took me a loooong time, but I was finally able to get Percolation.java workin
     ==> 5/5 tests passed
 
 
+>Chang He· 3 days ago 
+Hi Rafael,
+My approach, I think, is similar to yours. I use a WeightedQuickUnionUF instance and two arrays. However, I use one of the boolean array to directly store whether the site is connected to the top virtual node (rather than to bottom node) and use that array to back up isFull method. I think I use the way similar to yours to recursively propagate connectivity. Actually, I later found that in this way I could even eliminate the WeightedQuickUnionUF instance, and only use two boolean array, since I can use the last element of the "fullness" array to store whether the virtual bottom node is connected.
+
 ### W1-Interview Question 3
 
 **Successor with delete:** Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
