@@ -1,6 +1,6 @@
-W1-Interview Question 3
+### W1-Interview Question 3
 
-**Successor with delete. **Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
+**Successor with delete:** Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
 
 Remove x from S
 
