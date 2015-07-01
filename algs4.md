@@ -31,6 +31,10 @@ Hint: use the modification of the union-find data discussed in the previous ques
      1 (deleted)
 
      Find successor(0)= root(suc[0])=root(1)=2;
+     
+     Assume that we will delete 2 next, to make its root be 3, we should use
 
-ref: [blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
+     basic Union-Find instead of weighted union-find.
+ 
+     Ref:[blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
     
