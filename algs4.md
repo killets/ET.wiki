@@ -34,16 +34,21 @@ Hint: use the modification of the union-find data discussed in the previous ques
  
 * Ref:[blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
 
-       > Assume that we will delete 2 next, to make its root be 3, we should use
+       > The algorithm to solve the problem is to use union-find with path compression only 
 
-     basic Union-Find instead of weighted union-find.
-* Updated: we should use weighted union-find, and return max in component. This will decrease the running time to logarithmic.  Then the Find = return max[suc[i]];
+       > (i.e., do not use weighted quick union). (IT USES QU+path compression!)
+
+* Updated: we can use weighted union-find, and return max in component. This will also decrease the running time to logarithmic. Then the Find = return max[suc[i]];
      
        max[]: keep track max number in component. 
 
        int max=0;
+
        while[i!=id[i]]{
+
        if(id[i]>max)max=id[i];
+
        i=id[i];
+
        } 
     
