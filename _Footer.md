@@ -1,1 +1,1 @@
-Focus on making things better, not bigger.
+**FOCUS ON MAKING THINGS BETTER, NOT BIGGER.**
