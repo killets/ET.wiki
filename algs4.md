@@ -32,4 +32,5 @@ Hint: use the modification of the union-find data discussed in the previous ques
 
      Find successor(0)= root(suc[0])=root(1)=2;
 
-     ref: [blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
+ref: [blog](http://tech-wonderland.net/blog/interview-questions-successor-with-delete.html)
+    
