@@ -1,3 +1,29 @@
+### W1-Assignment Percolation
+
+>No, you just check the index for the root of the virtual top. If it's true then the top and bottom are connected and it percolates.
+
+>8.25 N^2 + 0.00 N + 208.00
+
+>Kevin Yarosh· 3 days ago 
+It took me a loooong time, but I was finally able to get Percolation.java working such that it handles backwash and only uses 1 N-by-N 2D byte array and 1 UF object (as well as 1 boolean value for caching the percolation state and 3 integers for code readability).  I'm using a virtual top and bottom node to determine percolation, but to determine whether a site is full, I used a recursive backFill() method in open().
+
+>I'm curious to know what the BitSet implementation looks like, since I'm not sure I want to invest the time it would take to make it work out myself. =P I'm still getting re-accustomed to Java.
+
+>Estimated memory for mine:
+>9.00 N^2 + 32.00 N + 176.00
+
+    Here are the timings as well:
+                                                 2 * connected()
+                 N   seconds       union()              + find()        constructor
+    ---------------------------------------------------------------------------------------------
+    => passed        8     0.00           66                    88                   1         
+    => passed       32     0.01          760                  1228                   1         
+    => passed      128     0.04        11294                 19174                   1         
+    => passed      512     0.23       185343                311580                   1         
+    => passed     1024     0.21       728916               1236128                   1         
+    ==> 5/5 tests passed
+
+
 ### W1-Interview Question 3
 
 **Successor with delete:** Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
