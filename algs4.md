@@ -40,15 +40,15 @@ Hint: use the modification of the union-find data discussed in the previous ques
 
 * Updated: we can use weighted union-find, and return max in component. This will also decrease the running time to logarithmic. Then the Find = return max[suc[i]];
      
-       max[]: keep track max number in component. 
+        max[]: keep track max number in component. 
 
-       int max=0;
+        int max=0;
 
-       while[i!=id[i]]{
+        while[i!=id[i]]{
 
-       if(id[i]>max)max=id[i];
+        if(id[i]>max)max=id[i];
 
-       i=id[i];
+        i=id[i];
 
-       } 
+        } 
     
