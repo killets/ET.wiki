@@ -28,6 +28,12 @@ It took me a loooong time, but I was finally able to get Percolation.java workin
 Hi Rafael,
 My approach, I think, is similar to yours. I use a WeightedQuickUnionUF instance and two arrays. However, I use one of the boolean array to directly store whether the site is connected to the top virtual node (rather than to bottom node) and use that array to back up isFull method. I think I use the way similar to yours to recursively propagate connectivity. Actually, I later found that in this way I could even eliminate the WeightedQuickUnionUF instance, and only use two boolean array, since I can use the last element of the "fullness" array to store whether the virtual bottom node is connected.
 
+* 1st approach: use 2 weightedUF instances.
+* 2nd approach: use 1 weightedUF instance(N*N+1) + 1 N*N array to store the information of bottom connectedness+ 1 percolation status. Everytime open a site, find neighbor's root, union the new site with its opened neighbor, do this four times, and finally update the root's status byte in 1-D array, also check and update the percolation flag. IsPercolation returns the reading result of percolation flag.  
+* 3rd approach: instead do the operation of checking connected status, IsPercolation method will check the virtual top's root(using find() method) about the 1-D array bottom connectedness.
+* 4th approach: use multiple virtual bottom point(N/2 max), if a new opened site is connected to both the vn and virtual top, then connect vn with virtual top.
+
+
 ### W1-Interview Question 3
 
 **Successor with delete:** Given a set of N integers S={0,1,...,N−1} and a sequence of requests of the following form:
