@@ -33,9 +33,11 @@ My approach, I think, is similar to yours. I use a WeightedQuickUnionUF instance
 * 3rd approach: instead do the operation of checking connected status, IsPercolation method will check the virtual top's root(using find() method) about the 1-D array bottom connectedness.
 * 4th approach: use multiple virtual bottom point(N/2 max), if a new opened site is connected to both the vn and virtual top, then connect vn with virtual top.
 
+  [REF](https://www.cs.princeton.edu/courses/archive/fall10/cos226/precepts/15UnionFind-Tarjan.pdf)
+
 * Update: 2 July
 
-Estimated student memory = 10.00 N^2 + 32.00 N + 208.00  (R^2 = 1.000)
+  Estimated student memory = 10.00 N^2 + 32.00 N + 208.00  (R^2 = 1.000)
 
 ### W1-Interview Question 3
 
