@@ -39,5 +39,7 @@
 
 [资源](https://www.evernote.com/shard/s21/sh/c2035c38-1a80-4fd4-8c93-8ca0ad9ffb48/35079ac1bf5ae3ea)
 
-##Persons
+##People
 [johncorser](http://www.johncorser.com/)
+[刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
+[孟岩] (http://weibo.com/smoothmonk#_rnd1436137404760)
