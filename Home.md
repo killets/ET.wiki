@@ -28,6 +28,8 @@
 
 [清华参考网址](https://www.coursera.org/course/dsalgo)
 
+[问题集合](http://cs.smith.edu/~orourke/TOPP/P11.html)
+
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 
