@@ -13,6 +13,10 @@
 
 [程序员练级](http://coolshell.cn/articles/4990.html#jtss-qzone)
 
+[怎样用两年时间面试一个人](http://mindhacks.cn/2011/11/04/how-to-interview-a-person-for-two-years/)
+
+[非常实际的Google员工经验与书单总结](http://zh.lucida.me/blog/on-learning-algorithms/)
+
 ## Course
 
 [Startup Stanford] https://www.coursera.org/course/startup
