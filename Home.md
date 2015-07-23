@@ -32,7 +32,7 @@
 
 [清华参考网址](https://www.coursera.org/course/dsalgo)
 
-[问题集合](http://cs.smith.edu/~orourke/TOPP/P11.html)
+[问题集合](http://cs.smith.edu/~orourke/TOPP/P11.html)  [ACM华科题集](http://acm.hust.edu.cn/vjudge/toIndex.action)
 
 [visualgo](http://visualgo.net/sorting.html#) 
 [slow speed visual sorting](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
