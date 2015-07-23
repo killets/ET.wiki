@@ -37,6 +37,8 @@
 [visualgo](http://visualgo.net/sorting.html#) 
 [slow speed visual sorting](https://www.cs.usfca.edu/~galles/visualization/ComparisonSort.html)
 
+[A*算法一系列](http://theory.stanford.edu/~amitp/GameProgramming/)
+
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 
