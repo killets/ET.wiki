@@ -23,6 +23,8 @@
 
 [Startup Stanford] https://www.coursera.org/course/startup
 
+[Distributed Systems](http://nil.csail.mit.edu/6.824/2015/schedule.html)
+
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
 
@@ -47,7 +49,7 @@
 [Bjarne Stroustrup c++](http://www.stroustrup.com/C++.html)
 
 [wikibook](http://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
-
+ 
 ## Git
 [gitHowTo](http://githowto.com/)
 
