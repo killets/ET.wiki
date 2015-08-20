@@ -55,9 +55,12 @@
 [葵花宝典](http://www.mitbbs.com/bbsdoc/Programming.html)
 
 [资源](https://www.evernote.com/shard/s21/sh/c2035c38-1a80-4fd4-8c93-8ca0ad9ffb48/35079ac1bf5ae3ea)
+
 [Amazon面经总结(汇总100多页)](http://pan.baidu.com/share/link?shareid=2511964462&uk=1279282535)
 
 [我的美国CS面试经验分享](http://blog.csdn.net/fightforyourdream/article/details/18376073)
+
+[Facebooker: how to prep](http://mjuchem.com/how-to-prep-for-swe-interview/)
 
 ##People
 1. [johncorser](http://www.johncorser.com/)
