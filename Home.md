@@ -1,5 +1,7 @@
 # Welcome to the ET wiki!
 
+[Google Guide](https://www.google.com/about/careers/students/guide-to-technical-development.html)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
