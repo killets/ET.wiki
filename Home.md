@@ -43,6 +43,9 @@
 
 [A*算法一系列](http://theory.stanford.edu/~amitp/GameProgramming/)
 
+###Leetcode
+[gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
+
 ###C++
 [StackOverflow C++](http://stackoverflow.com/tags/c%2b%2b/info)
 
