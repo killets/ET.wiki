@@ -1,1 +1,3 @@
 [Zhihu: general advice for international student](http://www.zhihu.com/question/19612095)
+
+[MSDN AA](https://e5.onthehub.com/WebStore/ProductsByMajorVersionList.aspx?cmi_cs=1&cmi_mnuMain=bdba23cf-e05e-e011-971f-0030487d8897&ws=9a73552b-cf9b-e011-969d-0030487d8897&vsro=8)
