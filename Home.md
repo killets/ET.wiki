@@ -43,6 +43,8 @@
 
 [A*算法一系列](http://theory.stanford.edu/~amitp/GameProgramming/)
 
+[Princeton Algorithm I video](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-49.mp4)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
