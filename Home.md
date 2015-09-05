@@ -55,6 +55,8 @@
 
 [wikibook](http://en.wikibooks.org/wiki/More_C%2B%2B_Idioms)
  
+[C++ FACTS](http://blog.jetbrains.com/clion/2015/07/infographics-cpp-facts-before-clion/)
+
 ## Git
 [gitHowTo](http://githowto.com/)
 
