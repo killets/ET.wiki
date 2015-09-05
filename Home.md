@@ -76,3 +76,4 @@
 2. [刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
 3. [孟岩] (http://weibo.com/smoothmonk#_rnd1436137404760)
 4. [hardikvasa](https://github.com/hardikvasa)
+5. [FB人工智能-G](http://www.zhihu.com/people/tian-yuan-dong)
