@@ -57,6 +57,9 @@
  
 [C++ FACTS](http://blog.jetbrains.com/clion/2015/07/infographics-cpp-facts-before-clion/)
 
+## Java
+[oracle](http://docs.oracle.com/javase/8/docs/)
+
 ## Git
 [gitHowTo](http://githowto.com/)
 
