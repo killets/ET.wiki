@@ -47,6 +47,8 @@
 
 [几本刷题书书评](http://1point3acres.com/bbs/blog-60425-1120.html)
 
+[基础整理](http://dongxicheng.org/knowledges-carding/)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
