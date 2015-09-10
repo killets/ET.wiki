@@ -78,6 +78,8 @@
 
 [Facebooker: how to prep](http://mjuchem.com/how-to-prep-for-swe-interview/)
 
+[8个月从CS菜鸟到拿到Google Offer的经历+内推](http://www.1point3acres.com/bbs/thread-77453-1-1.html)
+
 ##People
 1. [johncorser](http://www.johncorser.com/)
 2. [刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
