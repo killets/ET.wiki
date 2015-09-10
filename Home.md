@@ -45,6 +45,8 @@
 
 [Princeton Algorithm I video](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-49.mp4)
 
+[几本刷题书书评](http://1point3acres.com/bbs/blog-60425-1120.html)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
