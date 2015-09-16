@@ -1,3 +1,7 @@
+#StackOverflow
+[delete duplicate from vector](http://stackoverflow.com/questions/1041620/whats-the-most-efficient-way-to-erase-duplicates-and-sort-a-vector)
+
+
 [typecasting](http://www.cplusplus.com/doc/tutorial/typecasting/)
 ***
 [quickSort](http://algs4.cs.princeton.edu/23quicksort/QuickBars.java.html) [combo](https://megocode3.wordpress.com/2008/01/28/8/)
