@@ -9,5 +9,5 @@
 ***
 [read from file](http://www.cplusplus.com/doc/tutorial/files/) 使用ifstream, getline, while(read>>a)此类
 ***
-
-###[clock-vs-time-in-c] (http://stackoverflow.com/questions/12231166/timing-algorithm-clock-vs-time-in-c)
+[clock-vs-time-in-c++] (http://stackoverflow.com/questions/12231166/timing-algorithm-clock-vs-time-in-c)
+***
