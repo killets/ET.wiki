@@ -1,4 +1,5 @@
 ###Simple List
+[Eclipse setup](http://max.berger.name.s3-website-us-east-1.amazonaws.com/howto/cdt/ar01s04.html)
 [delete duplicate from vector](http://stackoverflow.com/questions/1041620/whats-the-most-efficient-way-to-erase-duplicates-and-sort-a-vector)
 
 ###A little detailed
