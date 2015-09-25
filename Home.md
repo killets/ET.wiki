@@ -49,6 +49,8 @@
 
 [基础整理](http://dongxicheng.org/knowledges-carding/)
 
+[Design Pattern](http://www.developer.com/design/article.php/1502691/A-Survey-of-Common-Design-Patterns.htm)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
