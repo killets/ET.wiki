@@ -1,5 +1,6 @@
 ###Simple List
 [Eclipse setup](http://max.berger.name.s3-website-us-east-1.amazonaws.com/howto/cdt/ar01s04.html)
+
 [delete duplicate from vector](http://stackoverflow.com/questions/1041620/whats-the-most-efficient-way-to-erase-duplicates-and-sort-a-vector)
 
 ###A little detailed
@@ -11,4 +12,6 @@
 [read from file](http://www.cplusplus.com/doc/tutorial/files/) 使用ifstream, getline, while(read>>a)此类
 ***
 [clock-vs-time-in-c++] (http://stackoverflow.com/questions/12231166/timing-algorithm-clock-vs-time-in-c)
+***
+[stanford link list problems](http://cslibrary.stanford.edu/105/LinkedListProblems.pdf)
 ***
