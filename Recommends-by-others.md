@@ -6,3 +6,5 @@
 ——《苦才是人生》
 
 > "It's not the best who win the race; it's the best prepared who win it." -googler@glassdoor
+
+>"The will to win means nothing without the will to prepare." - Juma Ikangaa, marathoner
