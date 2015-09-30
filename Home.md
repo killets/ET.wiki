@@ -84,6 +84,8 @@
 
 [8个月从CS菜鸟到拿到Google Offer的经历+内推](http://www.1point3acres.com/bbs/thread-77453-1-1.html)
 
+[DESIGN:其中有一个Harvard的课，大概两个小时（连接是 ），我觉得对我的帮助特别特别的大](https://www.youtube.com/watch?v=-W9F__D3oY4)
+
 ##People
 1. [johncorser](http://www.johncorser.com/)
 2. [刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
