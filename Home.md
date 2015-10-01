@@ -51,6 +51,8 @@
 
 [Design Pattern](http://www.developer.com/design/article.php/1502691/A-Survey-of-Common-Design-Patterns.htm)
 
+[台湾一个ACM入门培训](http://acm.nudt.edu.cn/~twcourse/)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
