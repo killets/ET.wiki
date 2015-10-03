@@ -1,0 +1,3 @@
+[dress code: a step above them, if they wear casual, then you'd better business casual](http://stackoverflow.com/questions/7125869/dress-code-for-programming-job-interviews) [Dress_code](https://en.wikipedia.org/wiki/Dress_code)
+
+[suit](http://www.zhihu.com/question/20874376)最郑重的suit，上下一套的，简单建议，如果你第一套西装，那么选深蓝黑色，不要纯黑。另外，选英式。至于要不要马夹，可不选。
