@@ -11,7 +11,9 @@
 ***
 [read from file](http://www.cplusplus.com/doc/tutorial/files/) 使用ifstream, getline, while(read>>a)此类
 ***
+
 [clock-vs-time-in-c++] (http://stackoverflow.com/questions/12231166/timing-algorithm-clock-vs-time-in-c)
 ***
 [stanford link list problems](http://cslibrary.stanford.edu/105/LinkedListProblems.pdf)
 ***
+[int to string: std::to_string()](http://en.cppreference.com/w/cpp/string/basic_string/to_string)
