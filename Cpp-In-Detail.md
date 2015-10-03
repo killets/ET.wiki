@@ -17,3 +17,5 @@
 [stanford link list problems](http://cslibrary.stanford.edu/105/LinkedListProblems.pdf)
 ***
 [int to string: std::to_string(), #include string](http://en.cppreference.com/w/cpp/string/basic_string/to_string)
+***
+[binary search, lo<=hi, hi=mid-1; lo=mid+1](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
