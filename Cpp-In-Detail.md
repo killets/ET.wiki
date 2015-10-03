@@ -9,11 +9,11 @@
 [quickSort](http://algs4.cs.princeton.edu/23quicksort/QuickBars.java.html) [combo](https://megocode3.wordpress.com/2008/01/28/8/)
     pivot划分medianof3优于random,因为前者能保证每次都取pivot在中间，而不是两端；另外，链接中双指针的用法值得注意，i<=hi, 而j  不用写j>=lo,特别注意的是划分时优先，左边<=，右边>, 这样j就不可能越过lo首位的pivot, 也就不会出现j--直到负数越界的情况，这个负数完全不在[lo, hi]范围内,传到下一个递归中，会乱套，导致程序崩溃。
 ***
-[read from file](http://www.cplusplus.com/doc/tutorial/files/) 使用ifstream, getline, while(read>>a)此类
+[read from file](http://www.cplusplus.com/doc/tutorial/files/), #include<fstream> 使用ifstream, getline, while(read>>a)此类
 ***
 
 [clock-vs-time-in-c++] (http://stackoverflow.com/questions/12231166/timing-algorithm-clock-vs-time-in-c)
 ***
 [stanford link list problems](http://cslibrary.stanford.edu/105/LinkedListProblems.pdf)
 ***
-[int to string: std::to_string()](http://en.cppreference.com/w/cpp/string/basic_string/to_string)
+[int to string: std::to_string(), #include<string>](http://en.cppreference.com/w/cpp/string/basic_string/to_string)
