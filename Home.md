@@ -88,7 +88,7 @@
 
 [DESIGN:其中有一个Harvard的课，大概两个小时（连接是 ），我觉得对我的帮助特别特别的大](https://www.youtube.com/watch?v=-W9F__D3oY4)
 
-[dress code: a step above them, if they wear casual, then you'd better business casual](http://stackoverflow.com/questions/7125869/dress-code-for-programming-job-interviews)
+[dress code: a step above them, if they wear casual, then you'd better business casual](http://stackoverflow.com/questions/7125869/dress-code-for-programming-job-interviews) [Dress_code](https://en.wikipedia.org/wiki/Dress_code)
 
 ##People
 1. [johncorser](http://www.johncorser.com/)
