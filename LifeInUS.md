@@ -7,3 +7,5 @@
 [TOP 20 File sharing websites](http://www.bloggingshout.com/document-sharing-sites/)
 
 [Life game](https://abetterlife.quora.com/Life-is-a-game-This-is-your-strategy-guide)
+
+[gym](http://www.nerdfitness.com/blog/2014/08/18/proper-gym-etiquette-how-to-not-be-a-newbie-in-the-gym/)
