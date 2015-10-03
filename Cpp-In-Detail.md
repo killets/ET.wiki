@@ -18,5 +18,7 @@
 ***
 [int to string: std::to_string(), #include string](http://en.cppreference.com/w/cpp/string/basic_string/to_string)
 ***
-[binary search, lo<=hi, hi=mid-1; lo=mid+1](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)***
-[is_sorted(.begin(),.end())](http://www.cplusplus.com/reference/algorithm/is_sorted/)***
+[binary search, lo<=hi, hi=mid-1; lo=mid+1](https://www.topcoder.com/community/data-science/data-science-tutorials/binary-search/)
+***
+[is_sorted(.begin(),.end())](http://www.cplusplus.com/reference/algorithm/is_sorted/)
+***
