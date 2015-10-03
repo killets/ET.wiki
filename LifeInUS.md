@@ -5,3 +5,5 @@
 [Pick a English Name by year](http://www.ssa.gov/cgi-bin/popularnames.cgi)
 
 [TOP 20 File sharing websites](http://www.bloggingshout.com/document-sharing-sites/)
+
+[Life game](https://abetterlife.quora.com/Life-is-a-game-This-is-your-strategy-guide)
