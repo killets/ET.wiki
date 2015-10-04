@@ -9,3 +9,5 @@
 [Life game](https://abetterlife.quora.com/Life-is-a-game-This-is-your-strategy-guide)
 
 [gym](http://www.nerdfitness.com/blog/2014/08/18/proper-gym-etiquette-how-to-not-be-a-newbie-in-the-gym/)
+
+[北美导购](http://www.jiansnet.com/topic/25603/Best-Rice-Cookers-in-USA)
