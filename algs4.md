@@ -1,3 +1,6 @@
+https://uva.onlinejudge.org/external/3/369.html
+
+
 ### W1-Assignment Percolation
 
 >No, you just check the index for the root of the virtual top. If it's true then the top and bottom are connected and it percolates.
