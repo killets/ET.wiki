@@ -53,6 +53,8 @@
 
 [台湾一个ACM入门培训](http://acm.nudt.edu.cn/~twcourse/)
 
+[Algorithm design manual](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)Algorithm design manual 2nd，作为非ACM出身的码农，这本书比算导实用很多，课后题也很实在，对回溯，动态规划这些编程技巧讲的非常清楚。
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 
@@ -88,6 +90,7 @@
 
 [DESIGN:其中有一个Harvard的课，大概两个小时（连接是 ），我觉得对我的帮助特别特别的大](https://www.youtube.com/watch?v=-W9F__D3oY4)
 
+[9个offer，12家公司，35场面试，从微软到谷歌，应届计算机毕业生的2012求职之路](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
 
 ##People
 1. [johncorser](http://www.johncorser.com/)
@@ -96,3 +99,4 @@
 4. [hardikvasa](https://github.com/hardikvasa)
 5. [FB人工智能-G](http://www.zhihu.com/people/tian-yuan-dong)
 6. [一般googler](http://blog.liubonan.com/?cat=19)
+7. [大三后起进google](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
