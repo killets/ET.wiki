@@ -3,3 +3,5 @@
 [suit](http://www.zhihu.com/question/20874376)最郑重的suit，上下一套的，简单建议，如果你第一套西装，那么选深蓝黑色，不要纯黑。另外，选英式。至于要不要马夹，可不选。
 
 [first interview suit](http://www.businessinsider.com/mens-interview-suits-2014-8) $500, basic style, fit your body
+
+[mitbbs suit](http://www.mitbbs.com/article_t/MedicalCareer/31332801.html)
