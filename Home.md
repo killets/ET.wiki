@@ -98,6 +98,6 @@
 3. [孟岩] (http://weibo.com/smoothmonk#_rnd1436137404760)
 4. [hardikvasa](https://github.com/hardikvasa)
 5. [FB人工智能-G](http://www.zhihu.com/people/tian-yuan-dong)
-6. [一般googler](http://blog.liubonan.com/?cat=19)
+6. [楠哥@google](http://blog.liubonan.com/?cat=19)
 7. [大三后起进google](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
 8. [niniane ms+google+..](http://niniane.blogspot.com/) [personal site](http://niniane.org/)
