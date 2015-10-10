@@ -103,5 +103,5 @@
 5. [FB人工智能-G](http://www.zhihu.com/people/tian-yuan-dong)
 6. [楠哥@google](http://blog.liubonan.com/?cat=19)
 7. [_Luc_大三后起@google](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
-8. [yinwang@google](http://www.yinwang.org/)
+8. [王垠yinwang@google](http://www.yinwang.org/)
 9. [ninian@ms+google+..](http://niniane.blogspot.com/) [personal site](http://niniane.org/)
