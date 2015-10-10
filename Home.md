@@ -96,6 +96,7 @@
 [9个offer，12家公司，35场面试，从微软到谷歌，应届计算机毕业生的2012求职之路](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
 
 ##People
+Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich, Linus Torvalds, Rob Pike, ...
 1. [johncorser](http://www.johncorser.com/)
 2. [刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
 3. [孟岩] (http://weibo.com/smoothmonk#_rnd1436137404760)
