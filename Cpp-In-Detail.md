@@ -22,5 +22,5 @@
 ***
 [is_sorted(.begin(),.end())](http://www.cplusplus.com/reference/algorithm/is_sorted/)
 ***
-[memcpy(a,tmp,used*sizeof(int)); n*SIZEOF(INT)](http://www.cplusplus.com/reference/cstring/memcpy/)
+[memcpy(a,tmp,used x sizeof(int)); n x SIZEOF(INT)](http://www.cplusplus.com/reference/cstring/memcpy/)
 ***
