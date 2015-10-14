@@ -29,6 +29,8 @@
 
 [分布式资源汇总](https://github.com/ty4z2008/Qix/blob/master/ds.md)
 
+[分布式系统领域经典论文翻译集](http://duanple.blog.163.com/blog/static/709717672011330101333271/)
+
 [Rutgers](http://www.krzyzanowski.org/417/syllabus.html)
 
 ###ALGORITHMS
