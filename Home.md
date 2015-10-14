@@ -21,6 +21,8 @@
 
 ## Course
 
+[algs4 video on cloud](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-52.mp4)
+
 [Startup Stanford] https://www.coursera.org/course/startup
 
 [Distributed Systems](http://nil.csail.mit.edu/6.824/2015/schedule.html)
