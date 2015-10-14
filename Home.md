@@ -27,6 +27,8 @@
 
 [分布式资源汇总](https://github.com/ty4z2008/Qix/blob/master/ds.md)
 
+[Rutgers](http://www.krzyzanowski.org/417/syllabus.html)
+
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
 
