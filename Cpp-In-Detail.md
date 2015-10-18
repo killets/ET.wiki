@@ -24,4 +24,4 @@
 ***
 [memcpy(a,tmp,used x sizeof(int)); n x SIZEOF(INT)](http://www.cplusplus.com/reference/cstring/memcpy/)
 ***
-[newed item initial value: use() or for to init](https://leetcode.com/submissions/detail/43299258/)
+[newed item initial value: use() or for to init](https://leetcode.com/submissions/detail/43299258/) new bool[size]();
