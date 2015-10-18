@@ -23,6 +23,8 @@
 
 [algs4 video on cloud](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-52.mp4) &[partII](https://d19vezwu8eufl6.cloudfront.net/algs4partII/recoded_videos%2Falgs4partII-11.mp4)
 
+[MIT:6-046j-introduction-to-algorithms-sma-5503-fall-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/video-lectures/)
+
 [Startup Stanford] https://www.coursera.org/course/startup
 
 [Distributed Systems](http://nil.csail.mit.edu/6.824/2015/schedule.html)
