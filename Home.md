@@ -117,3 +117,4 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 7. [_Luc_大三后起@google](http://www.cnblogs.com/figure9/archive/2013/01/09/2853649.html)
 8. [王垠yinwang@google](http://www.yinwang.org/)
 9. [ninian@ms+google+..](http://niniane.blogspot.com/) [personal site](http://niniane.org/)
+10. [普通](http://www.duzelong.com/wordpress/deep_learning/)
