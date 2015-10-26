@@ -1,5 +1,6 @@
 https://uva.onlinejudge.org/external/3/369.html
 
+[segmented_sieve](http://primesieve.org/segmented_sieve.html)
 
 ### W1-Assignment Percolation
 
