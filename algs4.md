@@ -2,6 +2,8 @@ https://uva.onlinejudge.org/external/3/369.html
 
 [segmented_sieve](http://primesieve.org/segmented_sieve.html)
 
+(http://www.wolframalpha.com/input/?i=%283%5E560%29+mod+561)
+
 ### W1-Assignment Percolation
 
 >No, you just check the index for the root of the virtual top. If it's true then the top and bottom are connected and it percolates.
