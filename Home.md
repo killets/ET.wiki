@@ -35,7 +35,7 @@
 
 [Rutgers](http://www.krzyzanowski.org/417/syllabus.html)
 
-[intro. to DataBase cs145](http://web.stanford.edu/class/cs145/)
+[intro. to DataBase cs145](http://web.stanford.edu/class/cs145/) & [SQL ops.](http://www.w3schools.com/sql/sql_orderby.asp)
 
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
