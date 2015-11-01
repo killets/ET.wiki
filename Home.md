@@ -26,6 +26,7 @@
 [MIT:6-046j-introduction-to-algorithms-sma-5503-fall-2005](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-introduction-to-algorithms-sma-5503-fall-2005/video-lectures/)
 
 [MIT:6-006-introduction-to-algorithms-fall-2011](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/)
+
 [Startup Stanford] https://www.coursera.org/course/startup
 
 [Distributed Systems](http://nil.csail.mit.edu/6.824/2015/schedule.html)
