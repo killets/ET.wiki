@@ -121,3 +121,4 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 9. [ninian@ms+google+..](http://niniane.blogspot.com/) [personal site](http://niniane.org/)
 10. [普通](http://www.duzelong.com/wordpress/deep_learning/)
 11. [蒋涛 CSDN创始人](http://weibo.com/csdncto?from=hissimilar_home#_rnd1446235400358)
+12. [李笑来](http://www.weibo.com/bylixiaolai)
