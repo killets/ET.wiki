@@ -124,3 +124,5 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 12. [李笑来](http://www.weibo.com/bylixiaolai)
 13. [stevehanov](http://stevehanov.ca/blog/)
 14. [刘未鹏](http://mindhacks.cn/)
+15. [清华郭家宝](https://www.byvoid.com/blog/list)
+
