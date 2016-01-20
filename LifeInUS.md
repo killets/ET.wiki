@@ -21,4 +21,4 @@
 [reddit 2 : shoes](https://www.reddit.com/r/malefashionadvice/comments/2cshwj/oc_a_guide_to_chukkas_these_aint_your_mommas_cdbs/)
 
 -------------------------------------------
-[How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI)
+[How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI) how much is this? It is $10,75. It was $10.75.
