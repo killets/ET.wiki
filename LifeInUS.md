@@ -19,3 +19,6 @@
 [reddit](https://www.reddit.com/r/malefashionadvice/comments/1jk2l9/the_suit_versatility_matrix_with_occasion/)
 
 [reddit 2 : shoes](https://www.reddit.com/r/malefashionadvice/comments/2cshwj/oc_a_guide_to_chukkas_these_aint_your_mommas_cdbs/)
+
+-------------------------------------------
+[How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI)
