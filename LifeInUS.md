@@ -14,7 +14,7 @@
 
 [台湾英语视频网站](https://tw.voicetube.com/)
 
-[在线单词读音](http://dictionary.cambridge.org/dictionary/english/resume)
+[在线单词读音](http://dictionary.chttps://github.com/killets/ET/wiki/LifeInUS/_edit#ambridge.org/dictionary/english/resume)
 
 [reddit](https://www.reddit.com/r/malefashionadvice/comments/1jk2l9/the_suit_versatility_matrix_with_occasion/)
 
@@ -23,6 +23,10 @@
 -------------------------------------------
 [How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI) how much is this? It is $10,75. It was $10.75.
 
-[How to greet in English?] (https://www.youtube.com/watch?v=orWL34vG3tY)
+[How to greet in English?] (https://www.youtube.com/watch?v=orWL34vG3tY) Hey, how's it going? --Good.  What's up?--Not much./[What's up?](https://www.youtube.com/watch?v=dmOKZLeFKCM) 
 
-[What kind of source?] What do you have?
+[What kind of source?] What do you have? I'll have ... please.
+
+[How to answer the phone?] (https://www.youtube.com/watch?v=VCb5qfNgNro) Hello? ... Speaking. /This is ..../
+
+
