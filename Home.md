@@ -127,4 +127,4 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 13. [stevehanov](http://stevehanov.ca/blog/)
 14. [刘未鹏](http://mindhacks.cn/)
 15. [清华郭家宝](https://www.byvoid.com/blog/list)
-
+16. [浙大写背包问题的香港工作](http://cuitianyi.com/)
