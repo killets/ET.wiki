@@ -20,6 +20,9 @@
 
 [reddit 2 : shoes](https://www.reddit.com/r/malefashionadvice/comments/2cshwj/oc_a_guide_to_chukkas_these_aint_your_mommas_cdbs/)
 
+------------------------------------------
+[美式食物](https://www.zhihu.com/question/20025408)
+
 -------------------------------------------
 [How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI) how much is this? It is $10,75. It was $10.75.
 
