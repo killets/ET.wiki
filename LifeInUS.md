@@ -25,7 +25,7 @@
 
 [How to greet in English?] (https://www.youtube.com/watch?v=orWL34vG3tY) Hey, how's it going? --Good.  What's up?--Not much./[What's up?](https://www.youtube.com/watch?v=dmOKZLeFKCM) 
 
-[What kind of source?] What do you have? I'll have ... please.
+[What kind of sauce?] What do you have? I'll have ... please. / Barbecue. /Ketchup/ Mustard(musterd)芥末 
 
 [How to answer the phone?] (https://www.youtube.com/watch?v=VCb5qfNgNro) Hello? ... Speaking. /This is ..../
 
