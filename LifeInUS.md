@@ -32,4 +32,4 @@
 
 [How to answer the phone?] (https://www.youtube.com/watch?v=VCb5qfNgNro) Hello? ... Speaking. /This is ..../
 
-
+[How to Start a Conversation with Anyone in English](https://www.youtube.com/watch?v=fThS1xugSkk) EXCUSE ME， do you know a good place around here to eat/have coffee?
