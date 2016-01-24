@@ -26,3 +26,8 @@
 ***
 10.[newed item initial value: use() or for to init](https://leetcode.com/submissions/detail/43299258/) `new bool [size] (); wsk = new unsigned int;      // default initialized (ie nothing happens)
 wsk = new unsigned int();    // zero    initialized (ie set to 0) `
+***
+11.[string default size] string s(10,'a');
+***
+12.[string substr] s.substr(1); s.substr(pos, len);
+***
