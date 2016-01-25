@@ -31,3 +31,5 @@ wsk = new unsigned int();    // zero    initialized (ie set to 0) `
 ***
 12.[string substr] s.substr(1); s.substr(pos, len);
 ***
+13.[array initialization](http://stackoverflow.com/questions/1065774/c-c-initialization-of-a-normal-array-with-one-default-value) int hash[256] = {-1}; initializes the 0th elem to -1 and the rest to 0. Use a loop. Or std::fill_n(array, 256, -1);
+***
