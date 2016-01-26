@@ -33,3 +33,7 @@ wsk = new unsigned int();    // zero    initialized (ie set to 0) `
 ***
 13.[array initialization](http://stackoverflow.com/questions/1065774/c-c-initialization-of-a-normal-array-with-one-default-value) int hash[256] = {-1}; initializes the 0th elem to -1 and the rest to 0. Use a loop. Or std::fill_n(array, 256, -1);
 ***
+14.[int isalnum( int c )](http://www.cplusplus.com/reference/cctype/isalnum/) 判断是否是字母或数字
+***
+15.[int toupper ( int c )](http://www.cplusplus.com/reference/cctype/toupper/) 不是小写字母则不变，Convert lowercase letter to uppercase
+***
