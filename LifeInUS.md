@@ -38,4 +38,9 @@
 
 [How to order coffee](https://www.youtube.com/watch?v=ZSKmo6nEZLY) I would like to have a small cappuccino with low fat milk and I'd like to add some caramel flavor to it. 
 
-[How to order in restaurant](https://www.youtube.com/watch?v=0Q3IvgfzeMM) Could you please recommend something to eat?
+[How to order in restaurant](https://www.youtube.com/watch?v=0Q3IvgfzeMM) [2nd video](https://www.youtube.com/watch?v=GLACfxlmfT4) Could you please recommend something to eat?
+Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
+
+[How to ride a bus](https://www.youtube.com/watch?v=Hy_6xFxgVwE)
+
+[How to order steak]() Medium rare
