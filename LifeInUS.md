@@ -44,8 +44,8 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 [How to ride a bus](https://www.youtube.com/watch?v=Hy_6xFxgVwE)
 
 [How to order steak]() "I'll have mine medium rare. No blood please." i'll have mine medium well please. 
-Well done - Self explanatory 
-Medium well -Cooked all the way through but not too dark or dry 
-medium - little bit of pink in the middle 
-medium rare- cooked about 1/4 inch deep both sides and pink in the middle 
-rare-cooked on both sides 1/4 inch deep and red in the middle 
+-Well done - Self explanatory 
+-Medium well -Cooked all the way through but not too dark or dry 
+-medium - little bit of pink in the middle 
+-medium rare- cooked about 1/4 inch deep both sides and pink in the middle 
+-rare-cooked on both sides 1/4 inch deep and red in the middle 
