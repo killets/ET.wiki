@@ -23,6 +23,8 @@
 ------------------------------------------
 [美式食物](https://www.zhihu.com/question/20025408)
 
+[牛排]厚一点的，摸抽，蒜，盐，辣椒，橄榄油，放一刻钟，热锅丁点油，先大火煎，1分钟翻一次面，大概10来分钟，不要压保汁 
+
 -------------------------------------------
 [How much is the fare?](https://www.youtube.com/watch?v=dJGPu2U_UzI) how much is this? It is $10,75. It was $10.75.
 
