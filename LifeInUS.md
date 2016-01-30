@@ -53,3 +53,8 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
  * rare-cooked on both sides 1/4 inch deep and red in the middle 
 
 [Burger King whopper](https://www.youtube.com/watch?v=wcZ9bItWwRI) [& pronunciation](http://dictionary.cambridge.org/us/pronunciation/english/whopper) wa)pper [& 3rd: French fries, whopper, cola](https://www.youtube.com/watch?v=4TxwYGe7Isc)
+
+[Fast food vocabulary](https://www.youtube.com/watch?v=6eHVAGFSiaE)
+
+[Ordering food]()
+
