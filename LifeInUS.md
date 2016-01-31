@@ -56,5 +56,5 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [Fast food vocabulary](https://www.youtube.com/watch?v=6eHVAGFSiaE)
 
-[Ordering food](http://www.elementalenglish.com/how-to-order-food-in-a-restaurant-in-english/) & [Video Conversation](https://www.youtube.com/watch?v=hUU8hwl7WHA) What are the options? What do you have? ... is fine. Tap water or bottled water.
+[Ordering food](http://www.elementalenglish.com/how-to-order-food-in-a-restaurant-in-english/) & [Video Conversation](https://www.youtube.com/watch?v=hUU8hwl7WHA) & [Teaching video](https://www.youtube.com/watch?v=fWafoyMV9ug) What are the options? What do you have? ... is fine. Tap water or bottled water.
 
