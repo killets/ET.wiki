@@ -58,3 +58,6 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [Ordering food](http://www.elementalenglish.com/how-to-order-food-in-a-restaurant-in-english/) & [Video Conversation](https://www.youtube.com/watch?v=hUU8hwl7WHA) & [Teaching video](https://www.youtube.com/watch?v=fWafoyMV9ug) What are the options? What do you have? ... is fine. Tap water or bottled water.
 
+[What to call people](https://www.youtube.com/watch?v=RKBP9F67-20) Officer, Mrs(Misiz,married), Ms(Miz),Unkown: Madam,Ma'am (a,apple); Man,dude; hey,guys;
+
+
