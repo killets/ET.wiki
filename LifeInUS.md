@@ -60,4 +60,6 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [What to call people](https://www.youtube.com/watch?v=RKBP9F67-20) Officer, Mrs(Misiz,married), Ms(Miz),Unkown: Madam,Ma'am (a,apple); Man,dude; hey,guys;
 
+[What's the Difference between Coffee, Espresso, Cappuccino, and Latte?](http://www.thecoffeebrewers.com/whdibecoesca.html) 我觉得区别就是coffee是最普通的，可以加糖和牛奶或cream；espresso,有点浓缩的意思，更浓，不加牛奶和cream，可以加糖；然后在espresso基础上加牛奶制成泡泡，cappuccino和latte的区别在于牛奶加热顺序，泡泡制法不同好像,cappuccino是1：1 milk:espresso, latte是2：1。 Milk or cream is never poured into espresso, although espresso can be sweetened with sugar if desired. **cappuccino 是cap不是cup**
+
 
