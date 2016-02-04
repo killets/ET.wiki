@@ -62,4 +62,4 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [What's the Difference between Coffee, Espresso, Cappuccino, and Latte?](http://www.thecoffeebrewers.com/whdibecoesca.html) 我觉得区别就是coffee是最普通的，可以加糖和牛奶或cream；espresso,有点浓缩的意思，更浓，不加牛奶和cream，可以加糖；然后在espresso基础上加牛奶制成泡泡，cappuccino和latte的区别在于牛奶加热顺序，泡泡制法不同好像,cappuccino是1：1 milk:espresso, latte是2：1。 Milk or cream is never poured into espresso, although espresso can be sweetened with sugar if desired. **[cappuccino](http://dictionary.cambridge.org/dictionary/english/cappuccino) 是cap不是cup， [Latte](http://dictionary.cambridge.org/dictionary/english/latte?q=Latte)是lati不是leti, [espresso](http://dictionary.cambridge.org/dictionary/english/espresso)** 
 
-[How are you doing?](https://www.youtube.com/watch?v=uLhvu0IanPE) great, how are you doing?
+[How are you doing?](https://www.youtube.com/watch?v=uLhvu0IanPE) great, how are you doing? ha ya doen? & [video2](https://www.youtube.com/watch?v=rufREM2nKRQ)
