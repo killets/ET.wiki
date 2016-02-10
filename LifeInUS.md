@@ -20,6 +20,7 @@
 
 [reddit 2 : shoes](https://www.reddit.com/r/malefashionadvice/comments/2cshwj/oc_a_guide_to_chukkas_these_aint_your_mommas_cdbs/)
 
+[English for new Americans]()
 ------------------------------------------
 [美式食物](https://www.zhihu.com/question/20025408)
 
