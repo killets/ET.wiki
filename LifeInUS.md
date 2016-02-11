@@ -38,7 +38,7 @@
 
 [How to Start a Conversation with Anyone in English](https://www.youtube.com/watch?v=fThS1xugSkk) EXCUSE ME， do you know a good place around here to eat/have coffee?
 
-[I'm gonna](https://www.youtube.com/watch?v=-stGMAQTibc&list=PL060BF75DE0656DF0&index=3) = I'm going to 
+[I'm gonna](https://www.youtube.com/watch?v=-stGMAQTibc&list=PL060BF75DE0656DF0&index=3) = I'm going to  [g^na]
 
 [How to order coffee](https://www.youtube.com/watch?v=ZSKmo6nEZLY) I would like to have a small cappuccino with low fat milk and I'd like to add some caramel flavor to it.  That's all, thanks.
 
