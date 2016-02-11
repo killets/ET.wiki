@@ -40,7 +40,7 @@
 
 [I'm gonna](https://www.youtube.com/watch?v=-stGMAQTibc&list=PL060BF75DE0656DF0&index=3) = I'm going to  [g^na]
 
-[How to order coffee](https://www.youtube.com/watch?v=ZSKmo6nEZLY) I would like to have a small cappuccino with low fat milk and I'd like to add some caramel flavor to it.  That's all, thanks.
+[How to order coffee](https://www.youtube.com/watch?v=ZSKmo6nEZLY) I would like to have a small cappuccino with low fat milk and I'd like to add some caramel flavor to it.  That's all, thanks. || skim milk (United States of America, Australia, and Canada), is made when all the cream (also called milkfat) is removed from whole milk.
 
 [How to order in restaurant](https://www.youtube.com/watch?v=0Q3IvgfzeMM) [2nd video](https://www.youtube.com/watch?v=GLACfxlmfT4) Could you please recommend something to eat?
 Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
