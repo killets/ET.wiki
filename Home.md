@@ -132,3 +132,4 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 16. [浙大写背包问题的香港工作](http://cuitianyi.com/)
 17. [郝培强](http://tiny4.org/blog/)
 18. [fACEBOOK 卢钧轶](http://cenalulu.github.io/mysql/how-i-become-a-facebook-dba/)
+19. [ruanyf](http://weibo.com/ruanyf?refer_flag=1028035010_&is_hot=1#_rnd1456006933730)
