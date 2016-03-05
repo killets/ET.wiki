@@ -86,6 +86,8 @@
  
 [C++ FACTS](http://blog.jetbrains.com/clion/2015/07/infographics-cpp-facts-before-clion/)
 
+[Google c++ class](https://developers.google.com/edu/c++/#null)
+
 ## Java
 [oracle](http://docs.oracle.com/javase/8/docs/)
 
