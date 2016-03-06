@@ -138,3 +138,4 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 
 ## Site
 1. [google developer updates](https://developers.google.com/web/updates/)
+2. [twitter google](https://twitter.com/google)
