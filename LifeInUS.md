@@ -70,5 +70,5 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [Does this bus go to ...?](http://english.stackexchange.com/questions/7305/enquiry-about-the-bus-route) 比 do you go to..要通用一些  [Please take me to ../ there/home](http://englishlive.ef.com/blog/useful-phrases-take-taxi-english/) 要去某个地方  [Hailing /heɪl/ a taxi](http://www.freetoursbyfoot.com/taxi-guide-hailing-cab-nyc/) 招手拦cab，中间亮灯表示可以拦
 
-[Navigating the New York Subway 很实用](http://www.freetoursbyfoot.com/navigating-new-york-subway-beginners-guide/)
+[Navigating the New York Subway 很实用](http://www.freetoursbyfoot.com/navigating-new-york-subway-beginners-guide/) 白色圈表示express，黑色圈表示local，站点下面都标有什么线路在此站停车
 
