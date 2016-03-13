@@ -68,7 +68,7 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [dining hall /ˈdaɪ.nɪŋ ˌhɔːl/:university/public](http://dictionary.cambridge.org/dictionary/english/dining-hall) [cafeteria /ˌkæf.əˈtɪr.i.ə/ university/street](http://dictionary.cambridge.org/dictionary/english/cafeteria)  [canteen /kænˈtiːn/:factory, ​office, military base, etc.](http://dictionary.cambridge.org/dictionary/english/canteen) A cafeteria is when you go through a line, choose the foods you would like and pay when you get to the cashier. And yes, at a university, this can be done through a student card.A restaurant is when you sit down, order something on the menu, have it served to you, and pay when you are done eating.A dining hall (at a university) is when walking inside, they swipe your card and then you can eat whatever and as much as you want. 学校教堂一般说dining hall，cafeteria有点类似自助is a self-service restaurant，restaurant有菜单点菜， canteen工厂或公司或军队食堂
 
-[Does this bus go to ...?](http://english.stackexchange.com/questions/7305/enquiry-about-the-bus-route) 比 do you go to..要通用一些  [Please take me to ../ there/home](http://englishlive.ef.com/blog/useful-phrases-take-taxi-english/) [Hailing a taxi](http://www.freetoursbyfoot.com/taxi-guide-hailing-cab-nyc/) 
+[Does this bus go to ...?](http://english.stackexchange.com/questions/7305/enquiry-about-the-bus-route) 比 do you go to..要通用一些  [Please take me to ../ there/home](http://englishlive.ef.com/blog/useful-phrases-take-taxi-english/) 要去某个地方  [Hailing /heɪl/ a taxi](http://www.freetoursbyfoot.com/taxi-guide-hailing-cab-nyc/) 招手拦cab，中间亮灯表示可以拦
 
 [Navigating the New York Subway 很实用](http://www.freetoursbyfoot.com/navigating-new-york-subway-beginners-guide/)
 
