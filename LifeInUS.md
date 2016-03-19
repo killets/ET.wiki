@@ -74,3 +74,6 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [Navigating the New York Subway 很实用](http://www.freetoursbyfoot.com/navigating-new-york-subway-beginners-guide/) 白色圈表示express，黑色圈表示local，站点下面都标有什么线路在此站停车
 
+[Starbuck sizes](http://www.foodworldnews.com/articles/7155/20141020/starbucks-cup-sizes-meaning-tell-me-what-grande-venti-and-trenta-means.htm) TALL Grande Venti 'VENN-tee.' Trenta  Grande is read as 'GRAWN-day.'
+
+[Qdoba]() Burrito
