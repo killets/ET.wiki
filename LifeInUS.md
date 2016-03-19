@@ -77,3 +77,5 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 [Starbuck sizes](http://www.foodworldnews.com/articles/7155/20141020/starbucks-cup-sizes-meaning-tell-me-what-grande-venti-and-trenta-means.htm) TALL Grande Venti 'VENN-tee.' Trenta  Grande is read as 'GRAWN-day.'
 
 [Qdoba](https://www.qdoba.com/downloads/Qdoba_Fax_Form_with_Breakfast-1-17-2015.pdf) [Burrito](http://dictionary.cambridge.org/dictionary/english/burrito?q=Burrito); [A flour tortilla /tɔːr.ˈti.ə/ is a type of soft, thin flatbread made from finely ground wheat flour.](https://www.google.com/search?q=TORTILLA&oq=TORTILLA&aqs=chrome..69i57&sourceid=chrome&ie=UTF-8) /tɔːrˈtiː.jə/  wrapped/bowl ;white/wheat/bowl bread; black or pinto bean, /ˈpɪn.t̬oʊ ˌbiːn/;   Salsa is the Italian and Spanish term for **sauce**, and in English-speaking countries usually refers to the sauces typical of Mexican cuisine.  **lettuce** /ˈlet̬.ɪs/;  corn;  **tomato**/təˈmeɪ.t̬oʊ/;  
+
+[Teriyaki]照烧（裹有那种浓酱的日式cooking做法）
