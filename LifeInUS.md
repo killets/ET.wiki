@@ -81,3 +81,5 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 [Teriyaki]照烧（裹有那种浓酱的日式cooking做法）
 
 [knif and fork](https://www.youtube.com/watch?v=sNE2DhQ1AZ4) 右手刀，左手叉，可以换，然后切时，刀背叉背； 没吃完是八字(另一个提到八字交叉是欧式，美式是放盘子的上部分，blade指向自己，刀叉平行放)，吃完放十点-四点方向。 [Napkin](https://www.youtube.com/watch?v=8g4KiornIpA) [第二个解释](https://www.youtube.com/watch?v=yo8Fgu1Qi0U)
+
+[how to interview, good demo](https://www.youtube.com/watch?v=OTdFPlXfFj4)
