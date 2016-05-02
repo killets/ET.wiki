@@ -1,5 +1,7 @@
 # Welcome to the ET wiki!
 
+[http://killets.github.io/blog/](http://killets.github.io/blog/)
+
 [Google Guide](https://www.google.com/about/careers/students/guide-to-technical-development.html)
 
 ## 书单：
