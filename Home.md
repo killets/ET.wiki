@@ -4,6 +4,11 @@
 
 [Google Guide](https://www.google.com/about/careers/students/guide-to-technical-development.html)
 
+## 近期关注
+[待字闺中] (http://www.mitbbs.com/bbsdoc/JobHunting.html)
+
+[地里](http://www.1point3acres.com/bbs/)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
