@@ -42,6 +42,8 @@
 
 [分布式系统领域经典论文翻译集](http://duanple.blog.163.com/blog/static/709717672011330101333271/)
 
+[分布式](http://henryr.github.io/distributed-systems-readings/)
+
 [Rutgers](http://www.krzyzanowski.org/417/syllabus.html)
 
 [intro. to DataBase cs145](http://web.stanford.edu/class/cs145/) & [SQL ops.](http://www.w3schools.com/sql/sql_orderby.asp)
