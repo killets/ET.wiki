@@ -48,6 +48,8 @@
 
 [MIT 6.006 Fall 2011 Lecture +HD](https://www.youtube.com/watch?v=9S4STigO2DY)
 
+[*6.851: Advanced Data Structures (Spring'12)](https://courses.csail.mit.edu/6.851/spring12/) [2](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-851-advanced-data-structures-spring-2012/calendar-and-notes/)
+
 ###ALGORITHMS
 [Introduction to Algorithms CLRS](http://videolectures.net/mit6046jf05_leiserson_lec01/)    [@Youtube](https://www.youtube.com/playlist?list=PL8B24C31197EC371C)     [notes](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-design-and-analysis-of-algorithms-spring-2012/lecture-notes/)
 
