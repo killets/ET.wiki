@@ -9,6 +9,8 @@
 
 [地里](http://www.1point3acres.com/bbs/)
 
+[cheat sheet](http://www.inf.udec.cl/~leo/lengprog2010)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
