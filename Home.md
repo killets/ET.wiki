@@ -30,6 +30,8 @@ Xournal
 
 [非常实际的Google员工经验与书单总结](http://zh.lucida.me/blog/on-learning-algorithms/)
 
+[俄电子书网站](http://gen.lib.rus.ec/)
+
 ## Course
 
 [algs4 video on cloud](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-52.mp4) &[partII](https://d19vezwu8eufl6.cloudfront.net/algs4partII/recoded_videos%2Falgs4partII-11.mp4)
