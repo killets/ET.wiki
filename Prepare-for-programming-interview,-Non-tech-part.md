@@ -5,3 +5,5 @@
 [first interview suit](http://www.businessinsider.com/mens-interview-suits-2014-8) $500, basic style, fit your body
 
 [mitbbs suit](http://www.mitbbs.com/article_t/MedicalCareer/31332801.html)
+
+[14条leadership principle](https://www.linkedin.com/pulse/so-you-want-work-amazon-heres-what-need-know-will?trk=prof-post)
