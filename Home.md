@@ -13,6 +13,8 @@
 
 Xournal 
 
+[billion-dollar-club](http://graphics.wsj.com/billion-dollar-club/)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
