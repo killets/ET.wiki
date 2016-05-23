@@ -7,3 +7,5 @@
 [mitbbs suit](http://www.mitbbs.com/article_t/MedicalCareer/31332801.html)
 
 [14条leadership principle](https://www.linkedin.com/pulse/so-you-want-work-amazon-heres-what-need-know-will?trk=prof-post)
+
+[Talk to recruiter](https://www.roberthalf.com/creativegroup/need-work/career-resources/finding-a-job-in-your-creative-field/how-to-talk-to-recruiters-and-get-a-recruiter-to-work-for-you)
