@@ -39,3 +39,5 @@ wsk = new unsigned int();    // zero    initialized (ie set to 0) `
 ***
 16.[ for(i=0, j=0; i<v1.size(), j<v2.size(); i++, j++)]错误的条件判断，应该用&&连接
 ***
+17.#include <string> std::string s = std::to_string(42);
+***
