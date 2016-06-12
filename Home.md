@@ -19,6 +19,8 @@ Xournal
 
 [算法c++](http://www.keithschwarz.com/interesting/)
 
+[黑客-自动驾驶](http://comma.ai/)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
