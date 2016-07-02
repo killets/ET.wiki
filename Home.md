@@ -25,6 +25,8 @@ Xournal
 
 [* 刷题总结](http://i2.wp.com/www.bo-song.com/wp-content/uploads/2015/12/523887312800985641.jpg?w=800)
 
+[CC150 MOCK interview](https://vimeo.com/114005872)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
