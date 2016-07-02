@@ -9,3 +9,5 @@
 [14条leadership principle](https://www.linkedin.com/pulse/so-you-want-work-amazon-heres-what-need-know-will?trk=prof-post)
 
 [Talk to recruiter](https://www.roberthalf.com/creativegroup/need-work/career-resources/finding-a-job-in-your-creative-field/how-to-talk-to-recruiters-and-get-a-recruiter-to-work-for-you)
+
+[]是否想和你一起工作？这个问题，cc150作者在mock中说是这个人是否自大自以为是，能够接受别人指出的错误，平和的改正，接受别人的feedback
