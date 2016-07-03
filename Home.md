@@ -151,6 +151,7 @@ Xournal
 Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich, Linus Torvalds, Rob Pike, ...
 
 11. [蒋涛 CSDN创始人](http://weibo.com/csdncto?from=hissimilar_home#_rnd1446235400358)
+12. [李笑来](http://www.weibo.com/bylixiaolai)
 1. [johncorser](http://www.johncorser.com/)
 2. [刘江 CSDN主编] (http://www.weibo.com/turingbook#_rnd1436138634961)
 3. [孟岩] (http://weibo.com/smoothmonk#_rnd1436137404760)
@@ -161,7 +162,6 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 8. [王垠yinwang@google](http://www.yinwang.org/)
 9. [ninian@ms+google+..](http://niniane.blogspot.com/) [personal site](http://niniane.org/)
 10. [普通](http://www.duzelong.com/wordpress/deep_learning/)
-12. [李笑来](http://www.weibo.com/bylixiaolai)
 13. [stevehanov](http://stevehanov.ca/blog/)
 14. [刘未鹏](http://mindhacks.cn/)
 15. [清华郭家宝](https://www.byvoid.com/blog/list)
