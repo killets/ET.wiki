@@ -4,6 +4,8 @@
 
 [Google Guide](https://www.google.com/about/careers/students/guide-to-technical-development.html)
 
+[How To Ask Questions The Smart Way](http://www.catb.org/esr/faqs/smart-questions.html)
+
 ## 近期关注
 [待字闺中] (http://www.mitbbs.com/bbsdoc/JobHunting.html)
 
