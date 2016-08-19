@@ -13,7 +13,7 @@
 
 [cheat sheet](http://www.inf.udec.cl/~leo/lengprog2010)
 
-［yc hackernews］（https://news.ycombinator.com）
+[yc hackernews](https://news.ycombinator.com)
 
 Xournal 
 
