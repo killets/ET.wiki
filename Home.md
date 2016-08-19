@@ -13,6 +13,8 @@
 
 [cheat sheet](http://www.inf.udec.cl/~leo/lengprog2010)
 
+［yc hackernews］（https://news.ycombinator.com）
+
 Xournal 
 
 [billion-dollar-club](http://graphics.wsj.com/billion-dollar-club/)
