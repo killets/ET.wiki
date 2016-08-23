@@ -40,7 +40,7 @@
 
 [What kind of sauce?] What do you have? I'll have ... please. / Barbecue. /Ketchup(catch up)/ Mustard(musterd)芥末 
 
-[How to answer the phone?] (https://www.youtube.com/watch?v=VCb5qfNgNro) Hello? ... Speaking. /This is ..../ Where are you come from?/ How can I help you?
+[How to answer the phone?] (https://www.youtube.com/watch?v=VCb5qfNgNro) Hello? ... Speaking. /This is ..../ Where are you come from?/ How can I help you?   /  Hello？Who is calling?
 
 [How to Start a Conversation with Anyone in English](https://www.youtube.com/watch?v=fThS1xugSkk) EXCUSE ME， do you know a good place around here to eat/have coffee?
 
