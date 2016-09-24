@@ -20,6 +20,8 @@
 
 [在线单词读音](http://dictionary.cambridge.org/dictionary/english/resume)
 
+[在线词典](http://www.ldoceonline.com/dictionary/)
+
 [reddit](https://www.reddit.com/r/malefashionadvice/comments/1jk2l9/the_suit_versatility_matrix_with_occasion/)
 
 [reddit 2 : shoes](https://www.reddit.com/r/malefashionadvice/comments/2cshwj/oc_a_guide_to_chukkas_these_aint_your_mommas_cdbs/)
