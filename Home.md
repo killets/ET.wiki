@@ -109,6 +109,8 @@ Xournal
 
 [Algorithm design manual Lecture](http://www3.cs.stonybrook.edu/~algorith/video-lectures/)由此书作者在Stony Brook讲述
  
+[MIT线性代数](https://ocw.mit.edu/faculty/gilbert-strang/)
+
 ###Leetcode
 [gitbook](http://algorithm.yuanbin.me/zh-cn/index.html)
 [一些经典题目](http://www.liubonan.com/?cat=147)
