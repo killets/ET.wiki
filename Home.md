@@ -31,6 +31,8 @@ Xournal
 
 [CC150 MOCK interview](https://vimeo.com/114005872)
 
+[kilobot](http://www.eecs.harvard.edu/ssr/projects/progSA/kilobot.html)
+
 ## 书单：
 * [Jolt Award: books&tools](https://en.wikipedia.org/wiki/Jolt_Awards)
 
