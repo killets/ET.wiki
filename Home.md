@@ -158,6 +158,8 @@ Xournal
 ##People
 Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich, Linus Torvalds, Rob Pike, ...
 
+[awesome-programmers](https://github.com/rekihattori/awesome-programmers)
+
 11. [蒋涛 CSDN创始人](http://weibo.com/csdncto?from=hissimilar_home#_rnd1446235400358)
 12. [李笑来](http://www.weibo.com/bylixiaolai)
 20. [runayf](http://weibo.com/ruanyf?refer_flag=1001030103_&is_hot=1)
