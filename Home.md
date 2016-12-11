@@ -160,6 +160,8 @@ Donald Knuth, Dennis Ritchie, Bjarne Stroustrup, Guido van Rossum, Brendan Eich,
 
 [awesome-programmers](https://github.com/rekihattori/awesome-programmers)
 
+[feedly](https://feedly.com/i/category/Tech)
+
 11. [蒋涛 CSDN创始人](http://weibo.com/csdncto?from=hissimilar_home#_rnd1446235400358)
 12. [李笑来](http://www.weibo.com/bylixiaolai)
 20. [runayf](http://weibo.com/ruanyf?refer_flag=1001030103_&is_hot=1)
