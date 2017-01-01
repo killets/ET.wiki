@@ -54,6 +54,8 @@ Xournal
 
 [程序员书单](http://www.cnblogs.com/figure9/p/developer-reading-list.html)
 
+[Algorithms on strings, trees , sequences]()
+
 ## Course
 
 [algs4 video on cloud](https://d19vezwu8eufl6.cloudfront.net/algs4partI/recoded_videos%2Falgs4partI-52.mp4) &[partII](https://d19vezwu8eufl6.cloudfront.net/algs4partII/recoded_videos%2Falgs4partII-11.mp4)
