@@ -1,5 +1,7 @@
 3/22～4/7/2016 赖世雄美语音标 +1 
 
+[wish list 1](http://www.goruck.com/gr1-rucksack-black-/p/GEAR-000574)
+
 [**Friends**](http://www.watchfree.to/tv-1421-Friends-tv-show-online-free-putlocker.html/season-2-episode-14)
 
 [Zhihu: general advice for international student](http://www.zhihu.com/question/19612095)
