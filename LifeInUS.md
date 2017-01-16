@@ -105,6 +105,8 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 Cajuns (/ˈkeɪdʒən/ Fries
 
+Ranch /ræntʃ/ 祺
+
 图书电影
 硅谷
 纸牌屋
