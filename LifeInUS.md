@@ -101,7 +101,9 @@ Any suggestions?  I'll have the ....May/Could I have the check/bill, please?
 
 [how to interview, good demo](https://www.youtube.com/watch?v=OTdFPlXfFj4)
 
-[pop+eyes::biscuit |ˈbiskit| a small, typically round cake of bread leavened with baking powder, baking soda, or sometimes yeast.  Cajuns (/ˈkeɪdʒən/ Fries](http://popeyes.com/menu/nutrition-information/)
+[pop+eyes::biscuit |ˈbiskit| a small, typically round cake of bread leavened with baking powder, baking soda, or sometimes yeast. ](http://popeyes.com/menu/nutrition-information/)
+
+Cajuns (/ˈkeɪdʒən/ Fries
 
 图书电影
 硅谷
