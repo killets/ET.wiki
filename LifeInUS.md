@@ -1,4 +1,5 @@
 3/22～4/7/2016 赖世雄美语音标 +1 
+[bento 本n多0](https://www.youtube.com/watch?v=83yawkvnPUo)
 
 [wish list 1](http://www.goruck.com/gr1-rucksack-black-/p/GEAR-000574)
 
