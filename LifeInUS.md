@@ -3,6 +3,8 @@
 
 [Gyudon 牛碗 beef bowl](http://www.rightpronunciation.com/languages/japanese/gyudon-12853.asp?id2=29&page=8)
 
+[Guacamole 牛油果酱料](https://www.youtube.com/watch?v=ZGjp2YNX5ws)
+
 [wish list 1](http://www.goruck.com/gr1-rucksack-black-/p/GEAR-000574)
 
 [**Friends**](http://www.watchfree.to/tv-1421-Friends-tv-show-online-free-putlocker.html/season-2-episode-14)
