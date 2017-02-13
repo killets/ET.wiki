@@ -1,6 +1,6 @@
 3/22～4/7/2016 赖世雄美语音标 +1 
 
-[Queso /ˈkeɪsəʊ/ @Qdoba Spanish for cheese] (https://www.youtube.com/watch?v=07t4yjigIOs)
+[Queso /ˈkeɪsəʊ/ 短元音apple的a不是ei @Qdoba Spanish for cheese] (https://www.youtube.com/watch?v=07t4yjigIOs)
 
 [bento 本n多0](https://www.youtube.com/watch?v=83yawkvnPUo)
 
