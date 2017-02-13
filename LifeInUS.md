@@ -1,4 +1,6 @@
 3/22～4/7/2016 赖世雄美语音标 +1 
+[Queso @Qdoba Spanish for cheese] (https://www.youtube.com/watch?v=07t4yjigIOs)
+
 [bento 本n多0](https://www.youtube.com/watch?v=83yawkvnPUo)
 
 [Gyudon 牛碗 beef bowl](http://www.rightpronunciation.com/languages/japanese/gyudon-12853.asp?id2=29&page=8)
